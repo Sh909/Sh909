@@ -10,12 +10,13 @@
   <a href="https://angel909sh.itch.io"><img alt="itch.io" src="https://img.shields.io/badge/itch.io-angel909sh-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white"></a>
 </p>
 
-## Apps for iPhone and iPad
+## Apps for iPhone, iPad and Mac
 
 | | App | |
 |:-:|---|---|
 | <img src="https://sh909.github.io/img/studiario.png" width="64" height="64" alt="Studiario icon"> | **[Studiario](https://sh909.github.io/studiario/)**<br>Study PDFs and EPUBs: highlight, take notes on a canvas linked to every page, solve equations and review with flashcards. | [Public beta on TestFlight](https://testflight.apple.com/join/ndDvgDE2) |
 | <img src="https://sh909.github.io/img/img-medidas.png" width="64" height="64" alt="IMG Medidas icon"> | **[IMG Measures](https://sh909.github.io/img-medidas/)**<br>Take a photo, mark something of known size and measure the rest: distances, areas, angles and perspective. | [App Store](https://apps.apple.com/app/id6837045210) |
+| <img src="https://sh909.github.io/img/phonevision.png" width="64" height="64" alt="PhoneVision icon"> | **[PhoneVision](https://sh909.github.io/phonevision/)**<br>Use your iPhone as a camera for your Mac, with a small live studio: scenes, screen capture, overlays, chroma key, audio mixer, virtual webcam and streaming. | [Code](https://github.com/Sh909/PhoneVision) |
 
 ## Tools for creators
 
@@ -26,6 +27,6 @@
 
 ## What I work with
 
-Swift · SwiftUI · PDFKit · Kotlin Multiplatform · Compose · Python · Qt (PySide6) · MCP
+Swift · SwiftUI · PDFKit · AVFoundation · VideoToolbox · Kotlin Multiplatform · Compose · Python · Qt (PySide6) · MCP
 
 <p align="center"><sub>Apps available in up to 16 languages · English · Español · Português · Italiano · Français · Deutsch · Nederlands · Dansk · Norsk · Polski · Čeština · Română · Ελληνικά · Русский · 日本語 · 한국어</sub></p>
