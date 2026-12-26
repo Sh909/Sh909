@@ -24,6 +24,7 @@
 |:-:|---|---|
 | <img src="https://sh909.github.io/img/pixelapp.png" width="64" height="64" alt="PixelApp icon"> | **[PixelApp](https://sh909.github.io/pixelapp/)**<br>Pixel art and sprite animation editor for Windows, Linux and Android, with an AI chat that draws with you (MCP). | [itch.io](https://angel909sh.itch.io/pixelapp) · [Microsoft Store](https://apps.microsoft.com/detail/9p7pl4x7h52p) |
 | <img src="https://sh909.github.io/img/svg-character.png" width="64" height="64" alt="SVG Character icon"> | **[SVG Character](https://github.com/Sh909/SVG-Character)**<br>Open-source editor for SVG game art with 2D bone animation; exports GIF and sprite sheets for Godot and Unity. | [itch.io](https://angel909sh.itch.io/svg-character) · [Code](https://github.com/Sh909/SVG-Character) |
+| 📈 | **[ASO App](https://github.com/Sh909/aso-app)**<br>Open-source App Store keyword rank tracker that runs on your own computer: daily positions by country, history charts and CSV export. | [Code](https://github.com/Sh909/aso-app) |
 
 ## What I work with
 
