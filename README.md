@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm AngelF 👋</h1>
 
 <p align="center">
-  I make apps and tools to <b>study, measure, draw and animate</b> — carefully built, in many languages, with no ads and no accounts.<br>
-  <sub>Hago apps y herramientas para estudiar, medir, dibujar y animar: hechas con cuidado, en muchos idiomas, sin anuncios y sin cuentas.</sub>
+  I make apps and tools to <b>study, edit PDFs, measure, draw and animate</b> — carefully built, in many languages, with no ads and no accounts.<br>
+  <sub>Hago apps y herramientas para estudiar, editar PDF, medir, dibujar y animar: hechas con cuidado, en muchos idiomas, sin anuncios y sin cuentas.</sub>
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@
 |:-:|---|---|
 | <img src="https://sh909.github.io/img/studiario.png" width="64" height="64" alt="Studiario icon"> | **[Studiario](https://sh909.github.io/studiario/)**<br>Study PDFs and EPUBs: highlight, take notes on a canvas linked to every page, solve equations and review with flashcards. | [Public beta on TestFlight](https://testflight.apple.com/join/ndDvgDE2) |
 | <img src="https://sh909.github.io/img/img-medidas.png" width="64" height="64" alt="IMG Medidas icon"> | **[IMG Measures](https://sh909.github.io/img-medidas/)**<br>Take a photo, mark something of known size and measure the rest: distances, areas, angles and perspective. | [App Store](https://apps.apple.com/app/id6837045210) |
+| <img src="https://raw.githubusercontent.com/Sh909/Sh909.github.io/main/img/pdf-simple.png" width="64" height="64" alt="PDF Simple icon"> | **[PDF Simple](https://github.com/Sh909/pdf-simple)** (PDF Ease)<br>Open-source PDF editor that really edits: change text and images, organize pages, sign, fill in forms and redact. It works offline and always saves a copy. | [Download for Mac](https://github.com/Sh909/pdf-simple/releases/latest) · [Code](https://github.com/Sh909/pdf-simple) |
 | <img src="https://sh909.github.io/img/phonevision.png" width="64" height="64" alt="PhoneVision icon"> | **[PhoneVision](https://sh909.github.io/phonevision/)**<br>Use your iPhone as a camera for your Mac, with a small live studio: scenes, screen capture, overlays, chroma key, audio mixer, virtual webcam and streaming. | [Code](https://github.com/Sh909/PhoneVision) |
 
 ## Tools for creators
@@ -28,6 +29,6 @@
 
 ## What I work with
 
-Swift · SwiftUI · PDFKit · AVFoundation · VideoToolbox · Kotlin Multiplatform · Compose · Python · Qt (PySide6) · MCP
+Swift · SwiftUI · PDFKit · PDFium · qpdf · AVFoundation · VideoToolbox · Kotlin Multiplatform · Compose · Python · TypeScript · Qt (PySide6) · MCP
 
-<p align="center"><sub>Apps available in up to 16 languages · English · Español · Português · Italiano · Français · Deutsch · Nederlands · Dansk · Norsk · Polski · Čeština · Română · Ελληνικά · Русский · 日本語 · 한국어</sub></p>
+<p align="center"><sub>Apps available in up to 17 languages · English · Español · Português · Italiano · Français · Deutsch · Nederlands · Dansk · Norsk · Svenska · Suomi · Polski · Čeština · Română · Ελληνικά · Русский · 日本語 · 한국어</sub></p>
